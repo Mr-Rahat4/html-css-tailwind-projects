@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About | Sylhet Tea House</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;1,9..144,600&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS (CDN build, basic layout helpers only, needs internet) -->
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+
+  <!-- Our own CSS -->
+  <link rel="stylesheet" href="sylhet.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="mx-auto flex max-w-6xl flex-col gap-3 px-4 py-3 sm:flex-row sm:items-center sm:justify-between sm:px-6">
+      <a href="home.html" class="flex items-center gap-3">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19C5 9 11 4 20 4c0 9-5 15-15 15Z"/><path d="M5 19l8-8"/></svg></span>
+        <span>
+          <span class="brand-name">Sylhet Tea House</span>
+          <span class="brand-sub">Bangladesh</span>
+        </span>
+      </a>
+      <nav aria-label="Main">
+        <ul class="flex flex-wrap items-center gap-1.5">
+          <li><a href="home.html" class="nav-link">Home</a></li>
+          <li><a href="about.html" class="nav-link is-current" aria-current="page">About</a></li>
+          <li><a href="ordertea.html" class="nav-link nav-cta">Order Tea</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="page-hero">
+      <div class="mx-auto max-w-6xl px-4 pb-14 pt-10 sm:px-6">
+        <p class="crumbs"><a href="home.html">Home</a> / About</p>
+        <h1 class="page-title reveal">About Sylhet Tea House</h1>
+        <p class="page-lead reveal">
+          We started with a simple idea: the tea people drink at home should taste as good as the
+          tea poured in the gardens. We work with tea growers around the Sylhet region and bring
+          their leaves to your cup without the long detour.
+        </p>
+      </div>
+    </section>
+
+    <section class="mx-auto max-w-6xl px-4 py-14 sm:px-6">
+      <div class="grid items-center gap-10 lg:grid-cols-2">
+        <div>
+          <p class="kicker">Our values</p>
+          <h2 class="section-title">What we believe</h2>
+          <ul class="check-list mt-6">
+            <li>Good tea starts with good leaves, so we buy from growers who care about quality.</li>
+            <li>Fair prices for pickers and growers keep the tradition alive.</li>
+            <li>Plain, honest packaging. You pay for the tea, not the box.</li>
+          </ul>
+        </div>
+        <img class="story-img" src="images/about.svg" width="640" height="440" loading="lazy"
+             alt="Rows of tea bushes on a hillside with a basket of fresh leaves in front">
+      </div>
+    </section>
+
+    <section class="mx-auto max-w-4xl px-4 py-8 sm:px-6">
+      <p class="kicker">The journey</p>
+      <h2 class="section-title">From bush to cup</h2>
+      <p class="section-sub">Five careful steps turn a fresh shoot into the tea in your cup.</p>
+      <ol class="timeline">
+        <li><strong>Plucking:</strong> fresh shoots are picked by hand.</li>
+        <li><strong>Withering:</strong> leaves rest so they lose some moisture.</li>
+        <li><strong>Rolling:</strong> the leaf is rolled to release its flavour.</li>
+        <li><strong>Oxidation:</strong> this step decides if tea is black, green or somewhere between.</li>
+        <li><strong>Drying and packing:</strong> the tea is dried, sorted and sealed.</li>
+      </ol>
+    </section>
+
+    <section class="mx-auto max-w-6xl px-4 py-14 sm:px-6">
+      <div class="grid items-start gap-8 lg:grid-cols-3">
+        <div class="lg:col-span-2">
+          <p class="kicker">Visit or call</p>
+          <h2 class="section-title">Opening hours</h2>
+          <div class="card table-card mt-6 overflow-x-auto">
+            <table class="data-table">
+              <caption>When you can visit or call us</caption>
+              <thead>
+                <tr><th scope="col">Day</th><th scope="col">Hours</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Saturday to Thursday</td><td>9:00 AM to 8:00 PM</td></tr>
+                <tr><td>Friday</td><td>3:00 PM to 9:00 PM</td></tr>
+              </tbody>
+              <tfoot>
+                <tr><td colspan="2">Hours may change during holidays.</td></tr>
+              </tfoot>
+            </table>
+          </div>
+        </div>
+        <aside class="card">
+          <h3 class="card-title">Find us</h3>
+          <p>Sylhet, Bangladesh</p>
+          <p class="mt-2"><a href="mailto:hello@sylhetteahouse.example" class="font-semibold underline">hello@sylhetteahouse.example</a></p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="mx-auto max-w-6xl px-4 pb-16 sm:px-6">
+      <div class="cta-band reveal">
+        <h2 class="cta-title">Place an order</h2>
+        <p>Tell us which tea you want and we will take care of the rest.</p>
+        <a href="ordertea.html" class="btn btn-light">Order tea now <span aria-hidden="true">&rarr;</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="mx-auto grid max-w-6xl gap-10 px-4 py-12 sm:px-6 md:grid-cols-3">
+      <div>
+        <p class="footer-title">Sylhet Tea House</p>
+        <p>Fresh tea from the green hills of north-eastern Bangladesh, packed with care and sent to your door.</p>
+      </div>
+      <div>
+        <p class="footer-title">Explore</p>
+        <ul class="footer-list">
+          <li><a href="home.html">Home</a></li>
+          <li><a href="about.html">About us</a></li>
+          <li><a href="ordertea.html">Order tea</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="footer-title">Contact</p>
+        <ul class="footer-list">
+          <li><a href="mailto:hello@sylhetteahouse.example">hello@sylhetteahouse.example</a></li>
+          <li>Sylhet, Bangladesh</li>
+          <li>Sat to Thu, 9:00 AM to 8:00 PM</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="mx-auto max-w-6xl px-4 py-5 sm:px-6">&copy; 2026 Sylhet Tea House. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>

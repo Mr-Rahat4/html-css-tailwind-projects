@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Home | Sylhet Tea House</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;1,9..144,600&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS (CDN build, basic layout helpers only, needs internet) -->
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+
+  <!-- Our own CSS -->
+  <link rel="stylesheet" href="sylhet.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="mx-auto flex max-w-6xl flex-col gap-3 px-4 py-3 sm:flex-row sm:items-center sm:justify-between sm:px-6">
+      <a href="home.html" class="flex items-center gap-3">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19C5 9 11 4 20 4c0 9-5 15-15 15Z"/><path d="M5 19l8-8"/></svg></span>
+        <span>
+          <span class="brand-name">Sylhet Tea House</span>
+          <span class="brand-sub">Bangladesh</span>
+        </span>
+      </a>
+      <nav aria-label="Main">
+        <ul class="flex flex-wrap items-center gap-1.5">
+          <li><a href="home.html" class="nav-link is-current" aria-current="page">Home</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="ordertea.html" class="nav-link nav-cta">Order Tea</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="hero">
+      <div class="mx-auto grid max-w-6xl items-center gap-10 px-4 pb-16 pt-12 sm:px-6 lg:grid-cols-2 lg:pb-24 lg:pt-16">
+        <div class="reveal">
+          <p class="eyebrow">Straight from Sylhet</p>
+          <h1 class="hero-title">A cup that tastes like <em>the hills</em></h1>
+          <p class="hero-text">
+            Sylhet is the heart of tea country in Bangladesh. Misty mornings, rain-fed slopes and
+            generations of pickers give every leaf its character. Browse our story, learn how the
+            tea is made, and order a fresh pack for your own kitchen.
+          </p>
+          <div class="flex flex-wrap gap-3">
+            <a href="ordertea.html" class="btn">Order tea now <span aria-hidden="true">&rarr;</span></a>
+            <a href="about.html" class="btn btn-ghost">Our story</a>
+          </div>
+          <ul class="chips">
+            <li class="chip">Hand-picked leaves</li>
+            <li class="chip">Packed fresh</li>
+            <li class="chip">Grown on Sylhet hills</li>
+          </ul>
+        </div>
+        <img class="hero-art" src="images/hero.svg" width="560" height="520"
+             alt="A steaming cup of tea in front of green tea hills at sunrise">
+      </div>
+    </section>
+
+    <section class="mx-auto max-w-6xl px-4 py-12 sm:px-6">
+      <p class="kicker">Why Sylhet</p>
+      <h2 class="section-title">Why people love Sylhet tea</h2>
+      <p class="section-sub">Three simple reasons the leaves from these hills end up in so many cups.</p>
+      <div class="stagger grid gap-6 md:grid-cols-3">
+        <article class="card reveal">
+          <span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 20l7-12 4 6 3-4 6 10Z"/></svg></span>
+          <h3 class="card-title">Grown on hills</h3>
+          <p>Gentle slopes and plenty of rain help the bushes produce soft, fresh young leaves.</p>
+        </article>
+        <article class="card reveal">
+          <span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19C5 9 11 4 20 4c0 9-5 15-15 15Z"/><path d="M5 19l8-8"/></svg></span>
+          <h3 class="card-title">Picked by hand</h3>
+          <p>Pickers choose the top two leaves and a bud, which is where the best flavour lives.</p>
+        </article>
+        <article class="card reveal">
+          <span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8l8-4 8 4v8l-8 4-8-4Z"/><path d="M4 8l8 4 8-4M12 12v8"/></svg></span>
+          <h3 class="card-title">Packed fresh</h3>
+          <p>We seal each pack soon after processing so the aroma reaches you intact.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="mx-auto max-w-6xl px-4 py-12 sm:px-6">
+      <p class="kicker">The collection</p>
+      <h2 class="section-title">Our teas at a glance</h2>
+      <p class="section-sub">Three classic teas, each with its own mood. Here is how they differ.</p>
+
+      <div class="stagger grid gap-6 md:grid-cols-3">
+        <article class="card tea-card reveal">
+          <div class="tea-art-wrap"><img class="tea-art" src="images/cup-black.svg" width="320" height="220" loading="lazy" alt="A cup of dark amber black tea"></div>
+          <div class="tea-body">
+            <span class="tea-tag">Bold &amp; malty</span>
+            <h3 class="card-title">Black tea</h3>
+            <p>Fully oxidised leaves give a strong, rich cup that stands up well to milk.</p>
+            <ul class="tea-meta"><li><strong>Best time:</strong> Morning, with milk</li></ul>
+          </div>
+        </article>
+        <article class="card tea-card reveal">
+          <div class="tea-art-wrap"><img class="tea-art" src="images/cup-green.svg" width="320" height="220" loading="lazy" alt="A cup of light green tea"></div>
+          <div class="tea-body">
+            <span class="tea-tag">Light &amp; fresh</span>
+            <h3 class="card-title">Green tea</h3>
+            <p>Quick heating stops oxidation, keeping the leaf bright, fresh and a little grassy.</p>
+            <ul class="tea-meta"><li><strong>Best time:</strong> Afternoon</li></ul>
+          </div>
+        </article>
+        <article class="card tea-card reveal">
+          <div class="tea-art-wrap"><img class="tea-art" src="images/cup-white.svg" width="320" height="220" loading="lazy" alt="A cup of pale golden white tea"></div>
+          <div class="tea-body">
+            <span class="tea-tag">Delicate &amp; sweet</span>
+            <h3 class="card-title">White tea</h3>
+            <p>Young buds are gently withered, giving a soft, sweet and very gentle cup.</p>
+            <ul class="tea-meta"><li><strong>Best time:</strong> Evening</li></ul>
+          </div>
+        </article>
+      </div>
+
+      <div class="card table-card mt-8 overflow-x-auto">
+        <table class="data-table">
+          <caption>Types of tea we offer</caption>
+          <thead>
+            <tr>
+              <th scope="col">Tea</th>
+              <th scope="col">How it is made</th>
+              <th scope="col">Taste</th>
+              <th scope="col">Best time to drink</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Black tea</th>
+              <td>Leaves are fully oxidised and dried</td>
+              <td>Strong, rich, slightly malty</td>
+              <td>Morning, with milk</td>
+            </tr>
+            <tr>
+              <th scope="row">Green tea</th>
+              <td>Leaves are heated quickly to stop oxidation</td>
+              <td>Light, fresh, grassy</td>
+              <td>Afternoon</td>
+            </tr>
+            <tr>
+              <th scope="row">White tea</th>
+              <td>Young buds are gently withered</td>
+              <td>Delicate and sweet</td>
+              <td>Evening</td>
+            </tr>
+            <tr>
+              <th scope="row">Seven-layer style</th>
+              <td colspan="3">A layered cup with different tea and milk mixes, a favourite local treat. Served as a special, not sold in packs.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="mx-auto max-w-6xl px-4 pb-16 sm:px-6">
+      <div class="cta-band reveal">
+        <h2 class="cta-title">Ready to taste the hills?</h2>
+        <p>Pick your tea, choose a pack size and we will deliver it fresh to your door.</p>
+        <a href="ordertea.html" class="btn btn-light">Order tea now <span aria-hidden="true">&rarr;</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="mx-auto grid max-w-6xl gap-10 px-4 py-12 sm:px-6 md:grid-cols-3">
+      <div>
+        <p class="footer-title">Sylhet Tea House</p>
+        <p>Fresh tea from the green hills of north-eastern Bangladesh, packed with care and sent to your door.</p>
+      </div>
+      <div>
+        <p class="footer-title">Explore</p>
+        <ul class="footer-list">
+          <li><a href="home.html">Home</a></li>
+          <li><a href="about.html">About us</a></li>
+          <li><a href="ordertea.html">Order tea</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="footer-title">Contact</p>
+        <ul class="footer-list">
+          <li><a href="mailto:hello@sylhetteahouse.example">hello@sylhetteahouse.example</a></li>
+          <li>Sylhet, Bangladesh</li>
+          <li>Sat to Thu, 9:00 AM to 8:00 PM</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="mx-auto max-w-6xl px-4 py-5 sm:px-6">&copy; 2026 Sylhet Tea House. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>

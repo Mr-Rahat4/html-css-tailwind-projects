@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 520" role="img">
+  <defs>
+    <clipPath id="disc"><circle cx="280" cy="236" r="214"/></clipPath>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fde9b8"/><stop offset="1" stop-color="#f3b565"/></linearGradient>
+    <linearGradient id="liquor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e29a45"/><stop offset="1" stop-color="#b5601a"/></linearGradient>
+  </defs>
+  <circle cx="280" cy="236" r="226" fill="none" stroke="#d9a441" stroke-width="3" stroke-dasharray="2 10" stroke-linecap="round" opacity=".7"/>
+  <g clip-path="url(#disc)">
+    <rect width="560" height="520" fill="url(#sky)"/>
+    <circle cx="390" cy="150" r="48" fill="#fff6d6" opacity=".95"/>
+    <circle cx="390" cy="150" r="70" fill="#fff6d6" opacity=".25"/>
+    <path d="M0 250C90 190 170 200 250 235s170-30 310-10V520H0Z" fill="#a9c78f"/>
+    <path d="M0 300C110 240 200 270 300 290s170-40 260-20V520H0Z" fill="#6fa67a"/>
+    <path d="M0 350C120 310 230 340 330 355s160-20 230-8V520H0Z" fill="#3f8159"/>
+    <g fill="none" stroke="#a9d39a" stroke-width="3" stroke-linecap="round" opacity=".55">
+      <path d="M30 372C150 340 260 366 360 376s140-4 190-2"/><path d="M10 396C140 364 260 392 370 402s130-4 190 0"/>
+      <path d="M60 322C140 296 220 316 300 322"/><path d="M330 300C390 290 450 296 520 290"/>
+    </g>
+  </g>
+  <!-- steam -->
+  <g fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" opacity=".85">
+    <path d="M238 292c-24-26 24-44 0-74"/><path d="M286 280c-24-26 24-44 0-74"/><path d="M334 292c-24-26 24-44 0-74"/>
+  </g>
+  <!-- cup -->
+  <ellipse cx="280" cy="474" rx="190" ry="22" fill="#000" opacity=".16"/>
+  <ellipse cx="280" cy="456" rx="178" ry="30" fill="#f7f0e2"/>
+  <ellipse cx="280" cy="452" rx="140" ry="20" fill="#eadfca"/>
+  <path d="M388 352c46-6 60 22 40 50-14 18-40 26-62 22" fill="none" stroke="#fffaf0" stroke-width="16" stroke-linecap="round"/>
+  <path d="M168 336h224c0 78-44 124-112 124S168 414 168 336Z" fill="#fffaf0"/>
+  <path d="M184 360c4 46 24 80 56 96-40-8-70-48-72-96Z" fill="#e9dfca" opacity=".8"/>
+  <ellipse cx="280" cy="336" rx="112" ry="22" fill="#fffaf0"/>
+  <ellipse cx="280" cy="338" rx="100" ry="17" fill="url(#liquor)"/>
+  <ellipse cx="262" cy="334" rx="52" ry="6" fill="#fff" opacity=".28"/>
+  <rect x="226" y="382" width="108" height="10" rx="5" fill="#d9a441" opacity=".85"/>
+  <!-- tea sprig -->
+  <g transform="translate(70 408) rotate(-12)">
+    <path d="M0 80C4 40 6 10 14 -34" fill="none" stroke="#2f6b45" stroke-width="5" stroke-linecap="round"/>
+    <path d="M14 -34c-18-18-6-40 8-46 10 20 6 36-8 46Z" fill="#8fc46b"/>
+    <path d="M6 10c-26-4-38-28-30-46 22 6 34 24 30 46Z" fill="#5da05a"/>
+    <path d="M8 36c26-2 42-26 36-46-24 6-38 22-36 46Z" fill="#3f8159"/>
+  </g>
+</svg>
